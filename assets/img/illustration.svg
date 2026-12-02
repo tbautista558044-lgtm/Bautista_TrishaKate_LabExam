@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240">
+  <!-- ground shadow -->
+  <ellipse cx="150" cy="222" rx="110" ry="12" fill="#f5b7c8" opacity=".6"/>
+  <!-- notebook -->
+  <g transform="rotate(-8 205 170)">
+    <rect x="165" y="120" width="90" height="100" rx="12" fill="#c9c3ff" stroke="#8f86e6" stroke-width="3"/>
+    <rect x="178" y="138" width="64" height="8" rx="4" fill="#fff"/>
+    <rect x="178" y="154" width="48" height="8" rx="4" fill="#fff"/>
+    <rect x="178" y="170" width="56" height="8" rx="4" fill="#fff"/>
+    <circle cx="232" cy="200" r="9" fill="#ffd36e"/>
+  </g>
+  <!-- mochi body -->
+  <ellipse cx="120" cy="175" rx="78" ry="55" fill="#ffffff" stroke="#f27a9b" stroke-width="4"/>
+  <!-- leaf -->
+  <path d="M100 125c8-22 46-22 54 0" fill="#9ed9b5" stroke="#5fae84" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- face -->
+  <circle cx="98" cy="170" r="7" fill="#4a3b45"/>
+  <circle cx="142" cy="170" r="7" fill="#4a3b45"/>
+  <circle cx="100" cy="167" r="2.4" fill="#fff"/>
+  <circle cx="144" cy="167" r="2.4" fill="#fff"/>
+  <path d="M112 184q8 8 16 0" fill="none" stroke="#4a3b45" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="80" cy="188" rx="11" ry="6" fill="#ffb3c6"/>
+  <ellipse cx="160" cy="188" rx="11" ry="6" fill="#ffb3c6"/>
+  <!-- pencil -->
+  <g transform="rotate(35 190 160)">
+    <rect x="182" y="110" width="16" height="70" rx="3" fill="#ffd36e" stroke="#e0a93a" stroke-width="2.5"/>
+    <rect x="182" y="104" width="16" height="10" rx="3" fill="#ff9fb8"/>
+    <path d="M182 180l8 16 8-16z" fill="#ffe7c4" stroke="#e0a93a" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <!-- sparkles -->
+  <path d="M40 60l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffd36e"/>
+  <path d="M250 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffffff"/>
+  <path d="M215 95l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#f27a9b"/>
+  <!-- heart -->
+  <path d="M70 105c-6-8-18-2-12 7l12 11 12-11c6-9-6-15-12-7z" fill="#ff8fab"/>
+</svg>
